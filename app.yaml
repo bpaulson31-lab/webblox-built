@@ -1,6 +1,6 @@
 kind: wasmer.io/App.v0
 name: webblox-single
-owner: YOUR_WASMER_USERNAME
+owner: bpaulson31-lab
 package: .
 annotations:
   anybuild.run/config:
