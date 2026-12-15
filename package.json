@@ -1,16 +1,20 @@
 {
-  "name": "webblox-wasmer-single",
-  "version": "1.0.0",
+  "name": "webblox",
   "private": true,
   "type": "module",
-  "engines": {
-    "node": "24.x"
-  },
+  "description": "Roblox's official browser client (WebClientApp), self-hosted",
   "scripts": {
-    "start": "node server.mjs"
+    "start": "node server.mjs",
+    "fetch:webblox": "node scripts/fetch-webblox.mjs",
+    "test": "bun test",
+    "typecheck": "tsc"
   },
   "dependencies": {
     "@mercuryworkshop/epoxy-transport": "3.0.1",
     "@mercuryworkshop/wisp-js": "0.5.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.13",
+    "typescript": "^5.9.3"
   }
 }
